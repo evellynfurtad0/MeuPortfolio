@@ -1,0 +1,124 @@
+.sobre-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4rem 8%;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+}
+
+body{
+  background: linear-gradient(135deg, #333333 0%, #000000 100%);
+}
+
+.sobre-titulo {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #db34c5;
+}
+
+.sobre-subtitulo {
+  color: #db34c5;
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+}
+
+/* Imagem de perfil */
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #db34c5;
+  margin: 0 auto 1.5rem;
+  display: block;
+  box-shadow: 0 5px 20px rgba(219, 52, 197, 0.3);
+}
+
+/* Seções */
+.section-card {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  border-radius: 15px;
+  background: rgba(28, 28, 46, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.section-card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+h2 {
+  color: #db34c5;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+
+.skills-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.skill-item {
+  margin-bottom: 1rem;
+}
+
+.skill-name {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.skill-bar {
+  height: 8px;
+  background: #3c2c50;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: #db34c5;
+  border-radius: 4px;
+}
+
+.interests-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.interest-item {
+  background: #3c2c50;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .sobre-container {
+    padding: 1rem;
+  }
+  
+  .profile-pic {
+    width: 140px;
+    height: 140px;
+  }
+  
+  .section-card {
+    padding: 1.5rem;
+  }
+  
+  .sobre-titulo {
+    font-size: 2rem;
+  }
+  
+  .sobre-subtitulo {
+    font-size: 1.1rem;
+  }
+}
